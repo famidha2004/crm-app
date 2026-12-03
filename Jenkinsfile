@@ -2,7 +2,7 @@ pipeline {
   agent any
   environment {
     DH        = credentials('dockerhub-creds')
-    IMAGE     = 'YOUR_DOCKERHUB_USER/crm-app'
+    IMAGE     = 'famidha/crm-app'
     CONTAINER = 'crm'
   }
   stages {
