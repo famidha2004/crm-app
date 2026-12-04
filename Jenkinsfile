@@ -34,7 +34,7 @@ pipeline {
           docker pull $IMAGE:$BUILD_NUMBER
           docker rm -f $CONTAINER || true
           docker run -d --name $CONTAINER --restart unless-stopped \
-            -p 127.0.0.1:8081:80 $IMAGE:$BUILD_NUMBER
+            -p 0.0.0.0:8081:80 $IMAGE:$BUILD_NUMBER
         '''
       }
     }
